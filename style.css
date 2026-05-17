@@ -32,8 +32,6 @@ body {
 #header{
     display: flex;
     width: 100%;
-    background: linear-gradient(to right, #032406,#004606,#004606,#02940e3d);
-    padding-top: px;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: flex-end;
@@ -42,7 +40,7 @@ body {
     padding-left: 20px;
     font-size: 1.125rem;
     list-style: none;
-    
+    backdrop-filter: blur(10px);
 }
 
 #header > li > a{
